@@ -1,0 +1,130 @@
+* {
+    border:              none;
+    border-radius:       20px;
+    font-family:         JetBrainsMono Nerd Font;
+    font-size:           15px;
+    font-weight:         bold;
+    box-shadow:          none;
+    text-shadow:         none;
+    transition-duration: 0s;
+}
+
+window {
+    color:      #cad3f5;
+    background: #24273a;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+window#waybar.solo {
+    background: #24273a;
+}
+
+#workspaces {
+    padding-right: 10px;
+    padding-left:  10px;
+    background:    #363a4f;
+    transition:    none;
+    /*margin-left:   15px;*/
+}
+
+#workspaces button {
+    padding-left:  3px;
+    padding-right: 3px;
+    transition:    none;
+    color:         #6e738d;
+    background:    transparent;
+}
+
+#workspaces button.visible {
+    color: #cad3f5;
+}
+
+#workspaces button.focused {
+    color: #cad3f5;
+}
+
+#workspaces button:hover {
+    transition:  none;
+    box-shadow:  inherit;
+    text-shadow: inherit;
+    color:       #a5adcb;
+    padding-top: 1px;
+}
+
+#workspaces button.urgent {
+    color: #ed8796;
+}
+
+#media, #mode, #battery, #network, #pulseaudio {
+    margin:    0px 6px 0px 5px;
+    min-width: 30px;
+}
+
+#mode {
+    color:         #181926;
+    background:    #ed8796;
+    margin-left:   10px;
+    padding-left:  10px;
+    padding-right: 10px;
+}
+
+#custom-media, #custom-time {
+    margin-left:   10px;
+    margin-right:  2px;
+    padding-left:  5px;
+    padding-right: 5px;
+    transition:    none;
+    color:         #cad3f5;
+}
+
+#bluetooth {
+    font-size:     20px;
+    margin-right:  2px;
+    padding-left:  5px;
+    padding-right: 10px;
+    transition:    none;
+    background:    transparent;
+    color:         #cad3f5;
+}
+
+#pulseaudio {
+    margin-left:   10px;
+    margin-right:  2px;
+    padding-left:  10px;
+    padding-right: 10px;
+    transition:    none;
+    background:    #363a4f;
+}
+
+#custom-battery {
+    margin-left:   2px;
+    margin-right:  2px;
+    padding-left:  10px;
+    padding-right: 10px;
+    transition:    none;
+    background:    #363a4f;
+}
+
+#network {
+    margin-left:   2px;
+    margin-right:  0px;
+    padding-left:  10px;
+    padding-right: 10px;
+    transition:    none;
+    background:    #363a4f;
+}
+
+tooltip {
+    background:    rgba(36, 39, 58, 0.9);
+    border:        1px solid #8aadf4;
+    border-radius: 10px;
+    padding:       8px 12px;
+}
+
+tooltip label {
+    color:     #cad3f5;
+    font-size: 15px;
+}
