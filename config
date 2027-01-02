@@ -28,9 +28,8 @@
 
     "clock": {
         "format": "{:%a %d/%m %R}",
-        "interval": 1,
+        "interval": 10,
         "tooltip": true,
-        //"tooltip-format": "{ordinal_date} {:%B %Y %T}"
         "tooltip-format": "<tt>{calendar}</tt>",
         "calendar": {
             "mode"             : "month",
@@ -42,7 +41,7 @@
                 "months":   "<span color='#f4dbd6'><b>{}</b></span>",
                 "days":     "<span color='#cad3f5'><b>{}</b></span>",
                 "weekdays": "<span color='#eed49f'><b>{}</b></span>",
-                "today":    "<span color='#ed8796'><b><u>{}</u></b></span>"
+                "today":    "<span color='#24273a' bgcolor='#cad3f5'><b>{}</b></span>"
             }
         },
         "actions": {
